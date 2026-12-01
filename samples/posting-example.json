@@ -1,0 +1,9 @@
+{
+  "id": "sample-1",
+  "source": "sample",
+  "company": "Example Corp (fictional)",
+  "title": "Site Reliability Engineer",
+  "location": "Remote, US",
+  "url": "https://example.com/jobs/sample-1",
+  "description": "We run Kubernetes on AWS and manage everything with Terraform. You will write Python and Go, build observability with Prometheus, join an on-call rotation, and help with incident response. Linux experience required."
+}

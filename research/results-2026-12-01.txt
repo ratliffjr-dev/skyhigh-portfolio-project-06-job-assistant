@@ -1,0 +1,90 @@
+
+Scanned 2374 postings, 51 matched the role.
+
+Matched postings:
+  [greenhouse/cloudflare] Senior Forward Deployed Infrastructure Engineer
+  [greenhouse/cloudflare] Senior Infrastructure Engineer, Storage Platform
+  [greenhouse/cloudflare] Senior Platform Engineer, Replicate
+  [greenhouse/gitlab] Senior Backend Engineer, Core DevOps
+  [greenhouse/gitlab] Senior Backend Engineer, Core DevOps: Artifact Central
+  [greenhouse/gitlab] Senior CX Platform Engineer
+  [greenhouse/gitlab] Senior CX Platform Engineer
+  [greenhouse/gitlab] Senior Staff SRE, Architecture Engineering: Hosted Runners
+  [greenhouse/gitlab] Site Reliability Engineer, Infrastructure Platforms — AMER (Intermediate to Senior Staff)
+  [greenhouse/gitlab] Site Reliability Engineer, Infrastructure Platforms — UK (Intermediate to Senior Staff)
+  [greenhouse/gitlab] Staff Backend Engineer, Core DevOps: CI/CD Artifact Management (PST)
+  [greenhouse/gitlab] Staff Site Reliability Engineer, Environment Automation 
+  [greenhouse/gitlab] Staff Site Reliability Engineer - Monitoring and Anomaly Detection (Monetization)   
+  [greenhouse/mongodb] Manager, Site Reliability Engineering - Storage Layer Service
+  [greenhouse/mongodb] Manager, Site Reliability Engineering - Storage Layer Service
+  [greenhouse/mongodb] Manager, Site Reliability Engineering - Storage Layer Service
+  [greenhouse/mongodb] Senior Platform Engineer
+  [greenhouse/mongodb] Senior Site Reliability Engineer, Agent Engine 
+  [greenhouse/mongodb] Senior Site Reliability Engineer, InfraSec
+  [greenhouse/mongodb] Senior Site Reliability Engineer, Infrastructure Security
+  [greenhouse/mongodb] Senior Software Engineer (SRE), Infrastructure Security
+  [greenhouse/mongodb] Site Reliability Engineer 3
+  [greenhouse/mongodb] Site Reliability Engineer (Senior or Staff), Atlas
+  [greenhouse/mongodb] Staff Site Reliability Engineer, InfraSec
+  [greenhouse/mongodb] Staff Site Reliability Engineer, Infrastructure Security
+  [greenhouse/elastic] Senior Site Reliability Engineer (Hosted Infra)
+  [greenhouse/elastic] Site Reliability Engineer - Platform Infrastructure
+  [greenhouse/elastic] Site Reliability Engineer - Platform Reliability
+  [greenhouse/elastic] Site Reliability Engineer - Platform Reliability
+  [greenhouse/elastic] Site Reliability Engineer - Platform Reliability
+  [greenhouse/elastic] Site Reliability Engineer - Platform Reliability
+  [greenhouse/elastic] Site Reliability Engineer - Platform Reliability
+  [greenhouse/elastic] Site Reliability Engineer - Platform Reliability
+  [greenhouse/twilio] DevOps Engineer (Observability)
+  [lever/palantir] DevOps Engineer
+  [lever/palantir] DevOps Engineer
+  [lever/palantir] Edge Infrastructure Engineer
+  [lever/palantir] Forward Deployed Infrastructure Engineer - UK Government
+  [lever/palantir] Forward Deployed Infrastructure Engineer - US Government
+  [lever/palantir] Forward Deployed Infrastructure Engineer - US Government
+  [lever/palantir] Forward Deployed Infrastructure Engineer - US Government
+  [lever/palantir] Forward Deployed Infrastructure Engineer, New Grad - UK Government
+  [lever/palantir] Forward Deployed Site Reliability Engineer - US Government
+  [lever/palantir] Platform Engineer - Identity Infrastructure
+  [lever/palantir] Platform Engineer - Identity Infrastructure
+  [lever/palantir] Platform Engineer - Identity Infrastructure
+  [lever/palantir] Site Reliability Engineer - US Government
+  [lever/palantir] Site Reliability Operations Analyst
+  [lever/palantir] Site Reliability Operations Analyst - Commercial
+  [lever/palantir] Site Reliability Operations Analyst - Legal
+  [lever/palantir] Site Reliability Operations Analyst - Legal
+
+term                     postings   share
+security                       39     76%
+go                             38     75%
+kubernetes                     32     63%
+python                         32     63%
+on-call                        31     61%
+observability                  30     59%
+terraform                      27     53%
+aws                            25     49%
+linux                          23     45%
+monitoring                     22     43%
+networking                     18     35%
+gcp                            18     35%
+azure                          18     35%
+load balancing                 17     33%
+automation                     16     31%
+ansible                        15     29%
+ci/cd                          14     27%
+incident response              12     24%
+helm                           12     24%
+prometheus                      9     18%
+cloudformation                  8     16%
+java                            8     16%
+docker                          7     14%
+bash                            7     14%
+grafana                         6     12%
+dns                             6     12%
+tcp/ip                          3      6%
+git                             3      6%
+infrastructure as code          3      6%
+eks                             3      6%
+iam                             1      2%
+microservices                   1      2%
+argo                            1      2%
