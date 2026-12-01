@@ -1,0 +1,247 @@
+{
+  "_note": "Source of truth for tailoring. The script only reorders and picks variants from what is written here. Contact info lives on your real resume, not in this public repo.",
+  "name": "Eric W. Ratliff Jr.",
+  "headline": "Cloud & DevOps Engineer",
+  "summary": "Cloud and DevOps engineer with two years building and operating AWS infrastructure as code, backed by hands-on network and security engineering experience. Works daily in Terraform, Docker, Kubernetes and Linux, and runs a self-built rack homelab as a testbed. Terraform Associate and Network+ certified, pursuing AWS SAA, LFCS and CKA.",
+  "skills": {
+    "Cloud": [
+      "AWS (EC2, S3, VPC, IAM, Lambda, CloudFront)"
+    ],
+    "IaC & Version Control": [
+      "Terraform",
+      "Git",
+      "GitHub"
+    ],
+    "Containers": [
+      "Docker",
+      "Docker Compose",
+      "Kubernetes"
+    ],
+    "Linux & Scripting": [
+      "Linux administration",
+      "Bash",
+      "Python",
+      "PowerShell"
+    ],
+    "Networking": [
+      "TCP/IP",
+      "DNS",
+      "DHCP",
+      "VLAN segmentation",
+      "routing",
+      "pfSense/OPNsense",
+      "VPN"
+    ],
+    "Security & Monitoring": [
+      "Firewalls",
+      "segmentation",
+      "vulnerability assessment",
+      "patching",
+      "alert triage"
+    ]
+  },
+  "experience": [
+    {
+      "company": "SoleCloud LLC, Washington, DC",
+      "title": "Cloud Engineer",
+      "dates": "Jan 2026 – Present",
+      "bullets": [
+        {
+          "variants": [
+            "Engineer and maintain AWS network infrastructure in Terraform across roughly 40 managed instances, cutting recurring configuration errors by an estimated 30%",
+            "Manage AWS infrastructure as code with Terraform across roughly 40 managed instances, cutting recurring configuration errors by an estimated 30%"
+          ],
+          "tags": [
+            "automation",
+            "networking"
+          ]
+        },
+        {
+          "variants": [
+            "Design and deploy multi-tier AWS network architectures (VPCs, subnets, routing, security groups)",
+            "Design and deploy multi-tier AWS networking (VPCs, subnets, routing, security groups) with security built in from the start"
+          ],
+          "tags": [
+            "networking",
+            "security"
+          ]
+        },
+        {
+          "variants": [
+            "Participate in architecture design reviews focused on security posture and cost efficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "SoleCloud LLC, Washington, DC",
+      "title": "DevOps Engineer",
+      "dates": "Jan 2025 – Dec 2025",
+      "bullets": [
+        "Built and version-controlled 8+ infrastructure builds in Git/GitHub with documentation for repeatable deployments",
+        {
+          "variants": [
+            "Troubleshot VPC, subnet, routing and security group issues across cloud environments, resolving most same-day through root-cause analysis",
+            "Troubleshot AWS networking (VPC, subnet, routing, security group) issues across cloud environments, resolving most same-day through root-cause analysis"
+          ],
+          "tags": [
+            "networking",
+            "aws"
+          ]
+        },
+        {
+          "variants": [
+            "Supported internal AWS environments, including IAM account provisioning and access management",
+            "Supported internal AWS environments, including IAM account provisioning and access management for security"
+          ],
+          "tags": [
+            "security"
+          ]
+        },
+        {
+          "variants": [
+            "Used AI coding assistants to speed up Terraform, scripting and infrastructure documentation, reviewing and testing all generated output before deployment"
+          ],
+          "tags": [
+            "automation"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Common Sense Consulting LLC, Washington, DC",
+      "title": "Network Security Engineer",
+      "dates": "Jun 2024 – Dec 2024",
+      "bullets": [
+        {
+          "variants": [
+            "Administered firewall rules, VPN access and network segmentation across client environments, strengthening audit readiness"
+          ],
+          "tags": [
+            "security",
+            "networking"
+          ]
+        },
+        {
+          "variants": [
+            "Monitored network traffic and endpoint security tools, triaging alerts and escalating potential threats"
+          ],
+          "tags": [
+            "monitoring",
+            "incident response"
+          ]
+        },
+        {
+          "variants": [
+            "Supported vulnerability assessments and patch management cycles for client networks"
+          ],
+          "tags": [
+            "security"
+          ]
+        },
+        "Documented network topology and security baselines for new client onboarding, reducing review time by roughly 20%"
+      ]
+    },
+    {
+      "company": "Common Sense Consulting LLC, Washington, DC",
+      "title": "Network Technician (Tier 2)",
+      "dates": "Oct 2023 – May 2024",
+      "bullets": [
+        {
+          "variants": [
+            "Resolved escalated connectivity, switching and network configuration issues for staff and client sites"
+          ],
+          "tags": [
+            "networking"
+          ]
+        },
+        "Handled 15+ tickets per week across network, hardware and access issues, prioritizing by impact and documenting resolutions",
+        {
+          "variants": [
+            "Supported senior engineers on client-site firewall and VPN deployments"
+          ],
+          "tags": [
+            "security"
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "AWS Network in Terraform",
+      "bullets": [
+        "Production-style AWS network as code: VPC, public/private subnets, routing, security groups"
+      ]
+    },
+    {
+      "name": "Docker & Kubernetes Deployment",
+      "bullets": [
+        "Containerized a two-service app and deployed it to Kubernetes on a self-hosted Linux server"
+      ]
+    },
+    {
+      "name": "Homelab",
+      "bullets": [
+        {
+          "variants": [
+            "9U rack with ThinkCentre Tiny nodes, managed switch, NAS and UPS; pfSense/OPNsense with VLAN segmentation; Jellyfin, Pi-hole and Plex on Docker Compose with Tailscale remote access"
+          ],
+          "tags": [
+            "networking",
+            "security",
+            "linux",
+            "dns"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Portfolio Site on AWS S3",
+      "bullets": [
+        {
+          "variants": [
+            "Custom static portfolio site (vanilla HTML, CSS, JavaScript) on S3 static website hosting"
+          ],
+          "tags": [
+            "aws"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Grain Lab (in progress)",
+      "bullets": [
+        "Standalone Linux film negative converter in Python and Qt that turns raw camera scans and scanner TIFFs into finished positives; models scanner flare, crosstalk and Dmax plus per-stock film profiles, with a unit-tested processing engine and a one-command installer"
+      ]
+    },
+    {
+      "name": "Retro Chat",
+      "bullets": [
+        {
+          "variants": [
+            "Cross-platform, end-to-end encrypted multi-user chat app (Python, Tkinter, PBKDF2 + Fernet/AES) with a relay server that only handles ciphertext; version-controlled in Git"
+          ],
+          "tags": [
+            "security"
+          ]
+        }
+      ]
+    }
+  ],
+  "certifications": {
+    "earned": [
+      "CompTIA Network+",
+      "HashiCorp Certified: Terraform Associate"
+    ],
+    "in_progress": [
+      "AWS Certified Solutions Architect – Associate",
+      "Linux Foundation Certified System Administrator (LFCS)",
+      "Certified Kubernetes Administrator (CKA)"
+    ]
+  },
+  "education": [
+    "Cloud Engineering Apprenticeship — Sky High Academy",
+    "Computer Technology, Network Enterprise Infrastructure Track — Bowie State University, Bowie, MD"
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "role": "Cloud / DevOps Engineer",
+  "level": "junior to mid",
+  "locations": [
+    "Remote",
+    "Maryland",
+    "Washington, DC",
+    "Virginia"
+  ],
+  "title_patterns": [
+    "devops",
+    "site reliability",
+    "sre",
+    "cloud engineer",
+    "cloud platform",
+    "platform engineer",
+    "infrastructure engineer"
+  ],
+  "sources": {
+    "greenhouse": [
+      "cloudflare",
+      "gitlab",
+      "datadog",
+      "mongodb",
+      "elastic",
+      "twilio"
+    ],
+    "lever": [
+      "palantir"
+    ]
+  },
+  "candidate_terms": [
+    "aws",
+    "azure",
+    "gcp",
+    "terraform",
+    "cloudformation",
+    "ansible",
+    "pulumi",
+    "docker",
+    "kubernetes",
+    "helm",
+    "eks",
+    "ci/cd",
+    "github actions",
+    "gitlab ci",
+    "jenkins",
+    "argo",
+    "linux",
+    "bash",
+    "python",
+    "go",
+    "java",
+    "prometheus",
+    "grafana",
+    "datadog",
+    "observability",
+    "monitoring",
+    "networking",
+    "vpc",
+    "dns",
+    "load balancing",
+    "tcp/ip",
+    "iam",
+    "security",
+    "incident response",
+    "on-call",
+    "infrastructure as code",
+    "automation",
+    "git",
+    "sql",
+    "microservices"
+  ],
+  "keywords": {
+    "must_have": [
+      "kubernetes",
+      "python",
+      "terraform",
+      "aws",
+      "linux",
+      "observability",
+      "security"
+    ],
+    "nice_to_have": [
+      "go",
+      "monitoring",
+      "networking",
+      "gcp",
+      "azure",
+      "load balancing",
+      "automation",
+      "ansible",
+      "ci/cd",
+      "helm",
+      "prometheus",
+      "docker"
+    ],
+    "soft_skills": [
+      "on-call",
+      "incident response"
+    ]
+  },
+  "aliases": {
+    "kubernetes": [
+      "k8s"
+    ],
+    "aws": [
+      "amazon web services"
+    ],
+    "ci/cd": [
+      "continuous integration",
+      "continuous delivery",
+      "continuous deployment"
+    ],
+    "infrastructure as code": [
+      "iac"
+    ],
+    "gcp": [
+      "google cloud"
+    ],
+    "vpc": [
+      "vpcs"
+    ],
+    "monitoring": [
+      "alerting"
+    ]
+  }
+}
